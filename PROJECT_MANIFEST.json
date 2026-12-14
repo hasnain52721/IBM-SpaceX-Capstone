@@ -1,0 +1,16 @@
+{
+  "project": "IBM Applied Data Science Capstone \u2014 SpaceX Falcon 9",
+  "author": "Hasnain Ali",
+  "repository": "https://github.com/hasnain52721/IBM-SpaceX-Capstone",
+  "notebooks": [
+    "01_API_Data_Collection.ipynb",
+    "02_Web_Scraping.ipynb",
+    "03_Data_Wrangling.ipynb",
+    "04_EDA_SQL.ipynb",
+    "05_EDA_Visualization.ipynb",
+    "06_Folium_Maps.ipynb",
+    "07_Predictive_Analysis.ipynb",
+    "08_IBM_Course_Dataset_Analysis.ipynb"
+  ],
+  "note": "Run notebooks to generate authentic outputs. Do not submit the template PDF without completing and validating results."
+}
